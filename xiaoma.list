@@ -1,0 +1,16 @@
+# UpdateTime: 2026-12-04 09:35:14
+# RuleCount: 14
+DOMAIN, out-public-web-net-a-internet-736356483.cn-northwest-1.elb.amazonaws.com.cn
+DOMAIN, api.xhorse.net.cn
+DOMAIN, apis.xhorse.net.cn
+DOMAIN, xm.xhorse.net.cn
+DOMAIN, box.xhorse.email
+IP-CIDR, 1.94.30.121/32, no-resolve
+IP-CIDR, 60.204.240.204/32, no-resolve
+IP-CIDR, 114.132.165.205/32, no-resolve
+IP-CIDR, 123.60.87.106/32, no-resolve
+IP-CIDR, 123.60.106.132/32, no-resolve
+IP-CIDR, 124.70.144.172/32, no-resolve
+IP-CIDR, 124.71.59.199/32, no-resolve
+IP-CIDR, 124.71.68.111/32, no-resolve
+IP-CIDR, 124.71.188.124/32, no-resolve
